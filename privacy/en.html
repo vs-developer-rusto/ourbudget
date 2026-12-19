@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Our Budget</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: #f8f8f5;
+    color: #16181b;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #d9dad6;
+    border-radius: 16px;
+    padding: 28px 24px;
+  }
+  h1 { margin: 0 0 4px; font-size: 26px; color: #004b4d; }
+  .meta { margin: 0 0 22px; font-size: 13px; color: #6b706e; }
+  h2 { margin: 22px 0 6px; font-size: 17px; }
+  p { margin: 0 0 10px; }
+  a { color: #057785; }
+  footer { margin-top: 24px; padding-top: 14px; border-top: 1px solid #e6e7e4; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Our Budget app (ru.svp.mybudget) for Android<br>Effective December 11, 2026</p>
+
+  <h2>1. General</h2>
+  <p>This policy describes what data the Our Budget app for Android processes and how it is protected. By using the app, you agree to this policy. Operator: private individual (the app developer), contact: <a href="mailto:vs_developer@inbox.ru">vs_developer@inbox.ru</a>.</p>
+
+  <h2>2. Data stored by the app</h2>
+  <p>You enter amounts of income, payments, loans, vacation pay, savings, dates and notes. This data is stored only on your device in a local SQLite database. The app does not send it to a server, does not require an account and does not connect to bank accounts.</p>
+
+  <h2>3. Backups and import</h2>
+  <p>JSON and CSV copies are created at your request through the system file dialog. The app cannot access files you have not selected. Import reads only the file you choose. You are responsible for storing the copies and for deciding whom you share them with.</p>
+
+  <h2>4. Notifications</h2>
+  <p>Reminders are generated locally. Showing notifications on Android 13 and later requires the POST_NOTIFICATIONS permission, which can be disabled in system or app settings. There are no push messages and no server-side mailing.</p>
+
+  <h2>5. Advertising</h2>
+  <p>The free version uses the Yandex Ads advertising SDK. The SDK may process an advertising ID, IP address, device information and ad impressions in accordance with Yandex’s privacy policy. Amounts, payments and notes are not transmitted to the advertising SDK. If a paid “Remove ads” feature is available in the app, its payment is processed by the app store; the app never receives your payment details.</p>
+
+  <h2>6. Editing from a computer and syncing between devices</h2>
+  <p>At your request, the app can start a local web server to edit data in a browser on your computer. The server works only in a local Wi-Fi network and requires an access code. Data is transferred directly between the phone and the computer, not through the developer’s server or the internet. Anyone who knows the address and the code can modify your budget, so do not enable the server on public networks and stop it after you finish.</p>
+  <p>Sync also works only on the local network. You choose which accounts and planned payments to share: on the source device they become readable by another device using the sync address and code or a QR code. Data is transferred directly between devices, not through the internet, cloud or a developer server. While the app is running on the source device, it serves the selected data on the local network; closing the app stops the sync server. The sync code is stored in the app settings and can be changed; previously paired devices must then be connected again. The connection does not use TLS encryption, so enable sync only on a trusted Wi-Fi network (for example, at home) and do not share the code with strangers.</p>
+
+  <h2>7. Other apps</h2>
+  <p>The “Other apps” section loads a public list of apps from GitHub Pages. During the request, GitHub receives standard technical data, including your IP address. The list is then cached on the device.</p>
+
+  <h2>8. Permissions</h2>
+  <p>POST_NOTIFICATIONS — local reminders; USE_BIOMETRIC — app unlock; RECEIVE_BOOT_COMPLETED — restoring reminders after reboot. Internet access is used for ads, the app list and local network sync. File access is only through the system file picker. CAMERA is used only to scan a sync QR code and a receipt QR code; photos are not saved.</p>
+
+  <h2>9. Security</h2>
+  <p>The PIN is stored as a hash in the app settings and is never transmitted externally. Android backup (allowBackup) is disabled. Protect your phone with a screen lock and do not share your PIN with others.</p>
+
+  <h2>10. Your rights</h2>
+  <p>You can edit or delete any data in the app, completely clear the database in “More → Data and backups → Delete all data”, or uninstall the app (which removes all local data). For any privacy questions, including data deletion requests, email <a href="mailto:vs_developer@inbox.ru">vs_developer@inbox.ru</a>.</p>
+
+  <h2>11. Changes</h2>
+  <p>This policy may be updated. The current version is available in the app. The effective date is shown at the top of this page.</p>
+
+  <h2>12. QR receipt scanner</h2>
+  <p>To read a receipt, the app opens the system camera or a photo picker. Only the QR code is read; the receipt text is not recognized. The image is processed locally on the device and deleted after recognition; it is not sent to the internet. The amount, date and fiscal data are inserted into the expense form, where you can review and correct them before saving.</p>
+
+  <footer>
+    Contact: <a href="mailto:vs_developer@inbox.ru">vs_developer@inbox.ru</a>
+  </footer>
+</main>
+</body>
+</html>
